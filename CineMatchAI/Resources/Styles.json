@@ -1,0 +1,1599 @@
+{
+  "version": "1.0.0",
+  "styles": [
+    {
+      "id": "sin_city",
+      "name": "Sin City",
+      "localizedName": "罪恶之城",
+      "description": "High-contrast noir with selective red color isolation",
+      "category": "noir",
+      "keywords": [
+        "noir",
+        "black_and_white",
+        "red",
+        "high_contrast",
+        "dark",
+        "selective_color"
+      ],
+      "referenceImage": "sin_city_ref",
+      "year": 2005,
+      "director": "Robert Rodriguez",
+      "effect": {
+        "type": "custom",
+        "customEffectClass": "SinCityEffect",
+        "parameters": null
+      },
+      "scoring": {
+        "tagBoosts": {
+          "high_contrast": 40,
+          "nighttime": 30,
+          "red_elements": 20
+        },
+        "brightnessFormula": null,
+        "contrastFormula": "min(contrast / 2, 25)"
+      },
+      "tmdbId": 187
+    },
+    {
+      "id": "schindlers_list",
+      "name": "Schindler's List",
+      "localizedName": "辛德勒的名单",
+      "description": "Stark black and white with subtle red accents, documentary feel",
+      "category": "noir",
+      "keywords": [
+        "black_and_white",
+        "red",
+        "documentary",
+        "historical",
+        "somber"
+      ],
+      "referenceImage": null,
+      "year": 1993,
+      "director": "Steven Spielberg",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "grayscaleBase": true,
+          "contrast": 1.15,
+          "brightness": -0.02,
+          "vignette": {
+            "strength": 0.3,
+            "radius": 1.0,
+            "color": [
+              20,
+              20,
+              20
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "high_contrast": 30,
+          "nighttime": 25,
+          "red_elements": 25
+        },
+        "brightnessFormula": null,
+        "contrastFormula": "min(contrast / 3, 15)"
+      },
+      "tmdbId": 424
+    },
+    {
+      "id": "casablanca",
+      "name": "Casablanca",
+      "localizedName": "卡萨布兰卡",
+      "description": "Classic silver screen black and white with soft contrast",
+      "category": "noir",
+      "keywords": [
+        "classic",
+        "silver_screen",
+        "soft",
+        "romantic",
+        "black_and_white"
+      ],
+      "referenceImage": null,
+      "year": 1942,
+      "director": "Michael Curtiz",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "grayscaleBase": true,
+          "contrast": 1.05,
+          "brightness": 0.02,
+          "vignette": {
+            "strength": 0.25,
+            "radius": 0.9,
+            "color": [
+              30,
+              30,
+              30
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "dim": 20,
+          "daylight": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 289
+    },
+    {
+      "id": "the_third_man",
+      "name": "The Third Man",
+      "localizedName": "第三人",
+      "description": "Expressionist noir with harsh shadows and dramatic angles",
+      "category": "noir",
+      "keywords": [
+        "expressionist",
+        "harsh_shadows",
+        "dramatic",
+        "noir",
+        "post_war"
+      ],
+      "referenceImage": null,
+      "year": 1949,
+      "director": "Carol Reed",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "grayscaleBase": true,
+          "contrast": 1.5,
+          "brightness": -0.08,
+          "vignette": {
+            "strength": 0.6,
+            "radius": 1.2,
+            "color": [
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "high_contrast": 35,
+          "nighttime": 30
+        },
+        "brightnessFormula": "max(0, (80 - brightness) / 4)",
+        "contrastFormula": null
+      },
+      "tmdbId": 1092
+    },
+    {
+      "id": "double_indemnity",
+      "name": "Double Indemnity",
+      "localizedName": "双重赔偿",
+      "description": "Film noir with warm sepia undertones and smoky atmosphere",
+      "category": "noir",
+      "keywords": [
+        "sepia",
+        "smoky",
+        "noir",
+        "detective",
+        "warm_noir"
+      ],
+      "referenceImage": null,
+      "year": 1944,
+      "director": "Billy Wilder",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "grayscaleBase": true,
+          "contrast": 1.2,
+          "brightness": -0.03,
+          "temperature": 4800,
+          "saturation": 0.3,
+          "vignette": {
+            "strength": 0.5,
+            "radius": 1.1,
+            "color": [
+              20,
+              15,
+              5
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "nighttime": 25,
+          "high_contrast": 20,
+          "warm_tones": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 1554
+    },
+    {
+      "id": "amelie",
+      "name": "Amélie",
+      "localizedName": "天使爱美丽",
+      "description": "Warm golden-green palette with dreamy saturation and vintage feel",
+      "category": "warm_vintage",
+      "keywords": [
+        "warm",
+        "golden",
+        "green",
+        "vintage",
+        "dreamy",
+        "saturated",
+        "french"
+      ],
+      "referenceImage": "amelie_ref",
+      "year": 2001,
+      "director": "Jean-Pierre Jeunet",
+      "effect": {
+        "type": "custom",
+        "customEffectClass": "AmelieEffect",
+        "parameters": null
+      },
+      "scoring": {
+        "tagBoosts": {
+          "warm_tones": 40,
+          "green_elements": 25,
+          "red_elements": 20,
+          "daylight": 15,
+          "dim": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 194
+    },
+    {
+      "id": "grand_budapest",
+      "name": "The Grand Budapest Hotel",
+      "localizedName": "布达佩斯大饭店",
+      "description": "Pastel candy colors with warm pink tones and whimsical feel",
+      "category": "warm_vintage",
+      "keywords": [
+        "pastel",
+        "pink",
+        "candy",
+        "symmetry",
+        "whimsical",
+        "warm"
+      ],
+      "referenceImage": "grand_budapest_ref",
+      "year": 2014,
+      "director": "Wes Anderson",
+      "effect": {
+        "type": "custom",
+        "customEffectClass": "GrandBudapestEffect",
+        "parameters": null
+      },
+      "scoring": {
+        "tagBoosts": {
+          "daylight": 30,
+          "warm_tones": 25,
+          "red_elements": 15
+        },
+        "brightnessFormula": "max(0, (brightness - 100) / 5)",
+        "contrastFormula": null
+      },
+      "tmdbId": 120467
+    },
+    {
+      "id": "wes_anderson",
+      "name": "Wes Anderson (Generic)",
+      "localizedName": "韦斯·安德森风格",
+      "description": "Muted pastel palette with mint, yellow, and coral tones",
+      "category": "warm_vintage",
+      "keywords": [
+        "pastel",
+        "mint",
+        "yellow",
+        "coral",
+        "symmetry",
+        "quirky"
+      ],
+      "referenceImage": null,
+      "year": 2014,
+      "director": "Wes Anderson",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "temperature": 5500,
+          "saturation": 0.85,
+          "contrast": 0.95,
+          "exposure": 0.1,
+          "shadowTint": {
+            "r": 0.5,
+            "g": 0.4,
+            "b": 0.35,
+            "intensity": 15
+          },
+          "vignette": {
+            "strength": 0.15,
+            "radius": 0.9,
+            "color": [
+              200,
+              180,
+              160
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "daylight": 25,
+          "warm_tones": 20
+        },
+        "brightnessFormula": "max(0, (brightness - 110) / 5)",
+        "contrastFormula": null
+      },
+      "tmdbId": 120467
+    },
+    {
+      "id": "o_brother",
+      "name": "O Brother, Where Art Thou?",
+      "localizedName": "逃狱三王",
+      "description": "Heavy sepia, dusty Depression-era desaturated warmth",
+      "category": "warm_vintage",
+      "keywords": [
+        "sepia",
+        "dusty",
+        "depression",
+        "warm",
+        "desaturated",
+        "southern"
+      ],
+      "referenceImage": null,
+      "year": 2000,
+      "director": "Coen Brothers",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "temperature": 4500,
+          "saturation": 0.6,
+          "contrast": 1.1,
+          "shadowTint": {
+            "r": 0.5,
+            "g": 0.4,
+            "b": 0.2,
+            "intensity": 30
+          },
+          "vignette": {
+            "strength": 0.3,
+            "radius": 1.0,
+            "color": [
+              60,
+              45,
+              20
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "warm_tones": 35,
+          "daylight": 20
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 14292
+    },
+    {
+      "id": "her",
+      "name": "Her",
+      "localizedName": "她",
+      "description": "Soft warm rose-tinted, dreamy low contrast with gentle pastel feel",
+      "category": "warm_vintage",
+      "keywords": [
+        "soft",
+        "warm",
+        "rose",
+        "dreamy",
+        "low_contrast",
+        "romantic"
+      ],
+      "referenceImage": null,
+      "year": 2013,
+      "director": "Spike Jonze",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "temperature": 5200,
+          "saturation": 0.9,
+          "contrast": 0.85,
+          "exposure": 0.05,
+          "shadowTint": {
+            "r": 0.5,
+            "g": 0.3,
+            "b": 0.35,
+            "intensity": 20
+          },
+          "vignette": {
+            "strength": 0.15,
+            "radius": 0.8,
+            "color": [
+              180,
+              130,
+              140
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "warm_tones": 30,
+          "daylight": 20,
+          "dim": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 152601
+    },
+    {
+      "id": "blade_runner",
+      "name": "Blade Runner 2049",
+      "localizedName": "银翼杀手 2049",
+      "description": "Futuristic orange-teal color split with fog and cyberpunk atmosphere",
+      "category": "scifi",
+      "keywords": [
+        "orange",
+        "teal",
+        "cyberpunk",
+        "fog",
+        "futuristic",
+        "neon"
+      ],
+      "referenceImage": "blade_runner_ref",
+      "year": 2017,
+      "director": "Denis Villeneuve",
+      "effect": {
+        "type": "custom",
+        "customEffectClass": "BladeRunnerEffect",
+        "parameters": null
+      },
+      "scoring": {
+        "tagBoosts": {
+          "nighttime": 35,
+          "warm_tones": 20
+        },
+        "brightnessFormula": "max(0, (130 - brightness) / 5)",
+        "contrastFormula": null
+      },
+      "tmdbId": 335984
+    },
+    {
+      "id": "the_matrix",
+      "name": "The Matrix",
+      "localizedName": "黑客帝国",
+      "description": "Digital green tint with darkened shadows and sci-fi atmosphere",
+      "category": "scifi",
+      "keywords": [
+        "green",
+        "digital",
+        "dark",
+        "cyberpunk",
+        "code",
+        "futuristic"
+      ],
+      "referenceImage": "matrix_ref",
+      "year": 1999,
+      "director": "The Wachowskis",
+      "effect": {
+        "type": "custom",
+        "customEffectClass": "MatrixEffect",
+        "parameters": null
+      },
+      "scoring": {
+        "tagBoosts": {
+          "nighttime": 30,
+          "green_elements": 25,
+          "high_contrast": 15
+        },
+        "brightnessFormula": "max(0, (120 - brightness) / 5)",
+        "contrastFormula": null
+      },
+      "tmdbId": 603
+    },
+    {
+      "id": "tron_legacy",
+      "name": "Tron: Legacy",
+      "localizedName": "创：战纪",
+      "description": "Neon blue-cyan against deep blacks, high contrast digital world",
+      "category": "scifi",
+      "keywords": [
+        "neon",
+        "blue",
+        "cyan",
+        "dark",
+        "high_contrast",
+        "digital"
+      ],
+      "referenceImage": null,
+      "year": 2010,
+      "director": "Joseph Kosinski",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "contrast": 1.4,
+          "saturation": 1.2,
+          "brightness": -0.05,
+          "temperature": 8500,
+          "shadowTint": {
+            "r": 0.0,
+            "g": 0.15,
+            "b": 0.3,
+            "intensity": 40
+          },
+          "highlightTint": {
+            "r": 0.1,
+            "g": 0.6,
+            "b": 0.7,
+            "intensity": 25
+          },
+          "vignette": {
+            "strength": 0.5,
+            "radius": 1.3,
+            "color": [
+              0,
+              5,
+              15
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "nighttime": 35,
+          "high_contrast": 25
+        },
+        "brightnessFormula": "max(0, (80 - brightness) / 4)",
+        "contrastFormula": null
+      },
+      "tmdbId": 20526
+    },
+    {
+      "id": "ex_machina",
+      "name": "Ex Machina",
+      "localizedName": "机械姬",
+      "description": "Cool sterile white-blue tones with clinical precision",
+      "category": "scifi",
+      "keywords": [
+        "cool",
+        "sterile",
+        "blue",
+        "clinical",
+        "minimal",
+        "AI"
+      ],
+      "referenceImage": null,
+      "year": 2014,
+      "director": "Alex Garland",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "temperature": 7500,
+          "saturation": 0.9,
+          "contrast": 1.05,
+          "exposure": 0.05,
+          "shadowTint": {
+            "r": 0.15,
+            "g": 0.2,
+            "b": 0.35,
+            "intensity": 20
+          },
+          "vignette": {
+            "strength": 0.2,
+            "radius": 0.8,
+            "color": [
+              30,
+              40,
+              60
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "dim": 20,
+          "nighttime": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 264660
+    },
+    {
+      "id": "interstellar",
+      "name": "Interstellar",
+      "localizedName": "星际穿越",
+      "description": "Muted earth tones, vast desaturated warmth with epic scale",
+      "category": "scifi",
+      "keywords": [
+        "earth",
+        "vast",
+        "desaturated",
+        "warm",
+        "epic",
+        "space"
+      ],
+      "referenceImage": null,
+      "year": 2014,
+      "director": "Christopher Nolan",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "temperature": 5800,
+          "saturation": 0.75,
+          "contrast": 1.1,
+          "shadowTint": {
+            "r": 0.3,
+            "g": 0.25,
+            "b": 0.2,
+            "intensity": 15
+          },
+          "vignette": {
+            "strength": 0.2,
+            "radius": 0.9,
+            "color": [
+              40,
+              35,
+              25
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "warm_tones": 20,
+          "daylight": 15,
+          "dim": 10
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 157336
+    },
+    {
+      "id": "moonlight",
+      "name": "Moonlight",
+      "localizedName": "月光男孩",
+      "description": "Cool blue-purple shadows with soft highlights and intimate feel",
+      "category": "cool_moody",
+      "keywords": [
+        "blue",
+        "purple",
+        "soft",
+        "intimate",
+        "cool",
+        "shadows"
+      ],
+      "referenceImage": null,
+      "year": 2016,
+      "director": "Barry Jenkins",
+      "effect": {
+        "type": "custom",
+        "customEffectClass": "MoonlightEffect",
+        "parameters": null
+      },
+      "scoring": {
+        "tagBoosts": {
+          "nighttime": 35,
+          "dim": 35
+        },
+        "brightnessFormula": "max(0, (100 - brightness) / 4)",
+        "contrastFormula": null
+      },
+      "tmdbId": 376867
+    },
+    {
+      "id": "the_revenant",
+      "name": "The Revenant",
+      "localizedName": "荒野猎人",
+      "description": "Cold blue natural light with bleak desaturated wilderness tones",
+      "category": "cool_moody",
+      "keywords": [
+        "cold",
+        "blue",
+        "natural",
+        "bleak",
+        "wilderness",
+        "survival"
+      ],
+      "referenceImage": null,
+      "year": 2015,
+      "director": "Alejandro Iñárritu",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "temperature": 8000,
+          "saturation": 0.65,
+          "contrast": 1.15,
+          "shadowTint": {
+            "r": 0.1,
+            "g": 0.2,
+            "b": 0.5,
+            "intensity": 40
+          },
+          "vignette": {
+            "strength": 0.4,
+            "radius": 0.8,
+            "color": [
+              10,
+              15,
+              30
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "nighttime": 30,
+          "dim": 25,
+          "green_elements": 15
+        },
+        "brightnessFormula": "max(0, (120 - brightness) / 5)",
+        "contrastFormula": null
+      },
+      "tmdbId": 281957
+    },
+    {
+      "id": "dunkirk",
+      "name": "Dunkirk",
+      "localizedName": "敦刻尔克",
+      "description": "Desaturated teal war tones with tension and grey skies",
+      "category": "cool_moody",
+      "keywords": [
+        "teal",
+        "desaturated",
+        "war",
+        "tension",
+        "grey",
+        "ocean"
+      ],
+      "referenceImage": null,
+      "year": 2017,
+      "director": "Christopher Nolan",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "temperature": 7200,
+          "saturation": 0.6,
+          "contrast": 1.2,
+          "shadowTint": {
+            "r": 0.1,
+            "g": 0.25,
+            "b": 0.35,
+            "intensity": 30
+          },
+          "vignette": {
+            "strength": 0.3,
+            "radius": 1.0,
+            "color": [
+              15,
+              20,
+              30
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "dim": 25,
+          "daylight": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 374720
+    },
+    {
+      "id": "sicario",
+      "name": "Sicario",
+      "localizedName": "边境杀手",
+      "description": "Amber-teal tension with border heat and desert contrast",
+      "category": "cool_moody",
+      "keywords": [
+        "amber",
+        "teal",
+        "tension",
+        "border",
+        "desert",
+        "thriller"
+      ],
+      "referenceImage": null,
+      "year": 2015,
+      "director": "Denis Villeneuve",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "temperature": 5000,
+          "saturation": 0.8,
+          "contrast": 1.25,
+          "shadowTint": {
+            "r": 0.1,
+            "g": 0.25,
+            "b": 0.4,
+            "intensity": 30
+          },
+          "highlightTint": {
+            "r": 0.6,
+            "g": 0.4,
+            "b": 0.1,
+            "intensity": 25
+          },
+          "vignette": {
+            "strength": 0.45,
+            "radius": 1.1,
+            "color": [
+              25,
+              15,
+              5
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "warm_tones": 25,
+          "nighttime": 20,
+          "dim": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 273481
+    },
+    {
+      "id": "zodiac",
+      "name": "Zodiac",
+      "localizedName": "十二宫",
+      "description": "Sickly yellow-green 70s thriller with institutional dread",
+      "category": "cool_moody",
+      "keywords": [
+        "yellow",
+        "green",
+        "70s",
+        "thriller",
+        "dread",
+        "institutional"
+      ],
+      "referenceImage": null,
+      "year": 2007,
+      "director": "David Fincher",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "saturation": 0.85,
+          "contrast": 1.1,
+          "colorMatrix": {
+            "r": [
+              0.95,
+              0.05,
+              0,
+              0
+            ],
+            "g": [
+              0.05,
+              1.05,
+              0.05,
+              0
+            ],
+            "b": [
+              0,
+              0.1,
+              0.8,
+              0
+            ],
+            "a": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "bias": [
+              0.02,
+              0.03,
+              0,
+              0
+            ]
+          },
+          "vignette": {
+            "strength": 0.3,
+            "radius": 1.0,
+            "color": [
+              30,
+              35,
+              10
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "dim": 25,
+          "green_elements": 20,
+          "warm_tones": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 1949
+    },
+    {
+      "id": "gone_girl",
+      "name": "Gone Girl",
+      "localizedName": "消失的爱人",
+      "description": "Cold desaturated suburban dread with slight green midtones",
+      "category": "cool_moody",
+      "keywords": [
+        "cold",
+        "desaturated",
+        "suburban",
+        "dread",
+        "thriller",
+        "green"
+      ],
+      "referenceImage": null,
+      "year": 2014,
+      "director": "David Fincher",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "temperature": 7000,
+          "saturation": 0.7,
+          "contrast": 1.15,
+          "shadowTint": {
+            "r": 0.15,
+            "g": 0.2,
+            "b": 0.25,
+            "intensity": 20
+          },
+          "vignette": {
+            "strength": 0.3,
+            "radius": 1.0,
+            "color": [
+              20,
+              25,
+              30
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "dim": 20,
+          "nighttime": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 210577
+    },
+    {
+      "id": "mad_max",
+      "name": "Mad Max: Fury Road",
+      "localizedName": "疯狂的麦克斯：狂暴之路",
+      "description": "Aggressive orange-teal split with overexposed highlights and desert heat",
+      "category": "gritty_action",
+      "keywords": [
+        "orange",
+        "teal",
+        "desert",
+        "action",
+        "overexposed",
+        "gritty"
+      ],
+      "referenceImage": "mad_max_ref",
+      "year": 2015,
+      "director": "George Miller",
+      "effect": {
+        "type": "custom",
+        "customEffectClass": "MadMaxEffect",
+        "parameters": null
+      },
+      "scoring": {
+        "tagBoosts": {
+          "warm_tones": 40,
+          "daylight": 25,
+          "high_contrast": 20
+        },
+        "brightnessFormula": "max(0, (brightness - 80) / 4)",
+        "contrastFormula": null
+      },
+      "tmdbId": 76341
+    },
+    {
+      "id": "300",
+      "name": "300",
+      "localizedName": "斯巴达300勇士",
+      "description": "Desaturated gold with sepia crush and epic high contrast",
+      "category": "gritty_action",
+      "keywords": [
+        "gold",
+        "sepia",
+        "epic",
+        "high_contrast",
+        "desaturated",
+        "war"
+      ],
+      "referenceImage": null,
+      "year": 2006,
+      "director": "Zack Snyder",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "temperature": 4200,
+          "saturation": 0.5,
+          "contrast": 1.5,
+          "brightness": -0.03,
+          "shadowTint": {
+            "r": 0.4,
+            "g": 0.3,
+            "b": 0.1,
+            "intensity": 35
+          },
+          "vignette": {
+            "strength": 0.5,
+            "radius": 1.2,
+            "color": [
+              40,
+              30,
+              10
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "warm_tones": 30,
+          "high_contrast": 25,
+          "daylight": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": "min(contrast / 2, 20)"
+      },
+      "tmdbId": 1271
+    },
+    {
+      "id": "fight_club",
+      "name": "Fight Club",
+      "localizedName": "搏击俱乐部",
+      "description": "Green-yellow grungy dark tones with underground feel",
+      "category": "gritty_action",
+      "keywords": [
+        "green",
+        "yellow",
+        "grungy",
+        "dark",
+        "underground",
+        "anarchist"
+      ],
+      "referenceImage": null,
+      "year": 1999,
+      "director": "David Fincher",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "saturation": 0.8,
+          "contrast": 1.3,
+          "exposure": -0.1,
+          "shadowTint": {
+            "r": 0.2,
+            "g": 0.3,
+            "b": 0.1,
+            "intensity": 35
+          },
+          "vignette": {
+            "strength": 0.5,
+            "radius": 1.2,
+            "color": [
+              15,
+              20,
+              5
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "nighttime": 30,
+          "dim": 20,
+          "green_elements": 20
+        },
+        "brightnessFormula": "max(0, (100 - brightness) / 5)",
+        "contrastFormula": null
+      },
+      "tmdbId": 550
+    },
+    {
+      "id": "se7en",
+      "name": "Se7en",
+      "localizedName": "七宗罪",
+      "description": "Dark desaturated green-brown with grimy oppressive atmosphere",
+      "category": "gritty_action",
+      "keywords": [
+        "dark",
+        "desaturated",
+        "green",
+        "brown",
+        "grimy",
+        "oppressive"
+      ],
+      "referenceImage": null,
+      "year": 1995,
+      "director": "David Fincher",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "saturation": 0.55,
+          "contrast": 1.2,
+          "exposure": -0.15,
+          "shadowTint": {
+            "r": 0.2,
+            "g": 0.25,
+            "b": 0.1,
+            "intensity": 40
+          },
+          "vignette": {
+            "strength": 0.6,
+            "radius": 1.3,
+            "color": [
+              10,
+              12,
+              5
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "nighttime": 35,
+          "dim": 25,
+          "high_contrast": 15
+        },
+        "brightnessFormula": "max(0, (80 - brightness) / 4)",
+        "contrastFormula": null
+      },
+      "tmdbId": 807
+    },
+    {
+      "id": "john_wick",
+      "name": "John Wick",
+      "localizedName": "疾速追杀",
+      "description": "High contrast blue-teal with neon accents in deep shadows",
+      "category": "gritty_action",
+      "keywords": [
+        "blue",
+        "teal",
+        "neon",
+        "high_contrast",
+        "action",
+        "night"
+      ],
+      "referenceImage": null,
+      "year": 2014,
+      "director": "Chad Stahelski",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "temperature": 7500,
+          "saturation": 1.1,
+          "contrast": 1.35,
+          "brightness": -0.03,
+          "shadowTint": {
+            "r": 0.05,
+            "g": 0.15,
+            "b": 0.4,
+            "intensity": 40
+          },
+          "vignette": {
+            "strength": 0.5,
+            "radius": 1.2,
+            "color": [
+              5,
+              10,
+              25
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "nighttime": 40,
+          "high_contrast": 25
+        },
+        "brightnessFormula": "max(0, (90 - brightness) / 4)",
+        "contrastFormula": null
+      },
+      "tmdbId": 245891
+    },
+    {
+      "id": "la_la_land",
+      "name": "La La Land",
+      "localizedName": "爱乐之城",
+      "description": "Saturated primary colors with golden hour romantic warmth",
+      "category": "dreamy_artistic",
+      "keywords": [
+        "saturated",
+        "primary",
+        "golden",
+        "romantic",
+        "musical",
+        "dream"
+      ],
+      "referenceImage": null,
+      "year": 2016,
+      "director": "Damien Chazelle",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "temperature": 5500,
+          "saturation": 1.3,
+          "contrast": 1.05,
+          "exposure": 0.05,
+          "vignette": {
+            "strength": 0.2,
+            "radius": 0.9,
+            "color": [
+              60,
+              40,
+              15
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "warm_tones": 35,
+          "daylight": 25,
+          "red_elements": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 313369
+    },
+    {
+      "id": "in_the_mood_for_love",
+      "name": "In the Mood for Love",
+      "localizedName": "花样年华",
+      "description": "Rich red-green lush tones with Wong Kar-wai intimacy",
+      "category": "dreamy_artistic",
+      "keywords": [
+        "red",
+        "green",
+        "lush",
+        "intimate",
+        "romantic",
+        "hong_kong"
+      ],
+      "referenceImage": null,
+      "year": 2000,
+      "director": "Wong Kar-wai",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "saturation": 1.25,
+          "contrast": 1.1,
+          "temperature": 5200,
+          "colorMatrix": {
+            "r": [
+              1.1,
+              0,
+              0.05,
+              0
+            ],
+            "g": [
+              0,
+              1.05,
+              0.05,
+              0
+            ],
+            "b": [
+              0.05,
+              0,
+              0.85,
+              0
+            ],
+            "a": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "bias": [
+              0.02,
+              0.01,
+              0,
+              0
+            ]
+          },
+          "vignette": {
+            "strength": 0.3,
+            "radius": 1.0,
+            "color": [
+              40,
+              20,
+              15
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "warm_tones": 30,
+          "red_elements": 25,
+          "green_elements": 20,
+          "dim": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 843
+    },
+    {
+      "id": "eternal_sunshine",
+      "name": "Eternal Sunshine of the Spotless Mind",
+      "localizedName": "美丽心灵的永恒阳光",
+      "description": "Overexposed dreamy soft nostalgic with faded memories feel",
+      "category": "dreamy_artistic",
+      "keywords": [
+        "overexposed",
+        "dreamy",
+        "soft",
+        "nostalgic",
+        "faded",
+        "memory"
+      ],
+      "referenceImage": null,
+      "year": 2004,
+      "director": "Michel Gondry",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "saturation": 0.85,
+          "contrast": 0.85,
+          "exposure": 0.2,
+          "temperature": 5800,
+          "vignette": {
+            "strength": 0.15,
+            "radius": 0.8,
+            "color": [
+              220,
+              210,
+              200
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "daylight": 25,
+          "warm_tones": 20,
+          "dim": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 38
+    },
+    {
+      "id": "life_of_pi",
+      "name": "Life of Pi",
+      "localizedName": "少年派的奇幻漂流",
+      "description": "Vibrant saturated magical world with ocean blue and warm highlights",
+      "category": "dreamy_artistic",
+      "keywords": [
+        "vibrant",
+        "saturated",
+        "magical",
+        "ocean",
+        "blue",
+        "warm"
+      ],
+      "referenceImage": null,
+      "year": 2012,
+      "director": "Ang Lee",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "saturation": 1.4,
+          "contrast": 1.15,
+          "shadowTint": {
+            "r": 0.1,
+            "g": 0.2,
+            "b": 0.4,
+            "intensity": 25
+          },
+          "highlightTint": {
+            "r": 0.5,
+            "g": 0.4,
+            "b": 0.2,
+            "intensity": 15
+          },
+          "vignette": {
+            "strength": 0.2,
+            "radius": 0.9,
+            "color": [
+              20,
+              30,
+              60
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "daylight": 30,
+          "warm_tones": 20,
+          "green_elements": 15
+        },
+        "brightnessFormula": "max(0, (brightness - 90) / 5)",
+        "contrastFormula": null
+      },
+      "tmdbId": 87827
+    },
+    {
+      "id": "parasite",
+      "name": "Parasite",
+      "localizedName": "寄生虫",
+      "description": "Subtle green-fluorescent institutional tones with class divide tension",
+      "category": "dreamy_artistic",
+      "keywords": [
+        "green",
+        "fluorescent",
+        "institutional",
+        "class",
+        "tension",
+        "korean"
+      ],
+      "referenceImage": null,
+      "year": 2019,
+      "director": "Bong Joon-ho",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "saturation": 0.85,
+          "contrast": 1.1,
+          "colorMatrix": {
+            "r": [
+              0.95,
+              0.03,
+              0,
+              0
+            ],
+            "g": [
+              0.02,
+              1.05,
+              0.02,
+              0
+            ],
+            "b": [
+              0,
+              0.05,
+              0.9,
+              0
+            ],
+            "a": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "bias": [
+              0,
+              0.015,
+              0,
+              0
+            ]
+          },
+          "vignette": {
+            "strength": 0.2,
+            "radius": 0.9,
+            "color": [
+              15,
+              25,
+              15
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "green_elements": 25,
+          "dim": 20,
+          "daylight": 15
+        },
+        "brightnessFormula": null,
+        "contrastFormula": null
+      },
+      "tmdbId": 496243
+    },
+    {
+      "id": "drive",
+      "name": "Drive",
+      "localizedName": "亡命驾驶",
+      "description": "Neon pink-blue night synthwave with retro 80s feel",
+      "category": "dreamy_artistic",
+      "keywords": [
+        "neon",
+        "pink",
+        "blue",
+        "night",
+        "synthwave",
+        "retro",
+        "80s"
+      ],
+      "referenceImage": null,
+      "year": 2011,
+      "director": "Nicolas Winding Refn",
+      "effect": {
+        "type": "parameterized",
+        "customEffectClass": null,
+        "parameters": {
+          "saturation": 1.2,
+          "contrast": 1.2,
+          "brightness": -0.02,
+          "shadowTint": {
+            "r": 0.15,
+            "g": 0.1,
+            "b": 0.4,
+            "intensity": 35
+          },
+          "highlightTint": {
+            "r": 0.5,
+            "g": 0.2,
+            "b": 0.4,
+            "intensity": 25
+          },
+          "vignette": {
+            "strength": 0.4,
+            "radius": 1.1,
+            "color": [
+              30,
+              10,
+              40
+            ]
+          }
+        }
+      },
+      "scoring": {
+        "tagBoosts": {
+          "nighttime": 40,
+          "red_elements": 20,
+          "high_contrast": 15
+        },
+        "brightnessFormula": "max(0, (90 - brightness) / 4)",
+        "contrastFormula": null
+      },
+      "tmdbId": 64690
+    }
+  ]
+}
